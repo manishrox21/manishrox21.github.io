@@ -21,13 +21,139 @@ section{padding:44px 5%}.wrap{max-width:1100px;margin:auto}.head{text-align:cent
 .badge{display:inline-block;background:#e8f5ee;color:#167347;border-radius:30px;padding:4px 10px;font-size:.8rem;font-weight:750}.note{font-size:.88rem;color:var(--muted)}
 footer{background:var(--navy);color:#dbe8f5;padding:25px 5%;text-align:center}footer p{margin:4px}
 @media(max-width:760px){.inner{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.nav{justify-content:center}nav{justify-content:center}.hero{padding-top:40px}}
+  
+.hero{
+  position:relative;
+  overflow:hidden;
+  padding:65px 5%;
+  color:white;
+  background:linear-gradient(125deg,#061735,#064b9b 60%,#0879c9);
+}
+.hero:before,.hero:after{
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  background:#ffffff0c;
+  pointer-events:none;
+}
+.hero:before{width:360px;height:360px;right:-90px;top:-150px}
+.hero:after{width:260px;height:260px;left:-100px;bottom:-150px}
+.hero-layout{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1.4fr .6fr;
+  gap:25px;
+  align-items:center;
+  position:relative;
+  z-index:1;
+}
+.hero-kicker{
+  display:inline-block;
+  background:#ffffff20;
+  border:1px solid #ffffff45;
+  padding:6px 13px;
+  border-radius:30px;
+  font-size:.85rem;
+  font-weight:750;
+}
+.hero h1{
+  font-size:clamp(2.1rem,5vw,3.5rem);
+  line-height:1.18;
+  margin:17px 0;
+  color:white;
+}
+.hero h1 span{color:#ffda45}
+.hero p{color:#e1edff;max-width:650px}
+.hero-tags{
+  display:flex;
+  gap:9px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+.hero-tag{
+  background:#ffffff18;
+  border:1px solid #ffffff45;
+  padding:8px 12px;
+  border-radius:10px;
+  font-weight:700;
+  font-size:.88rem;
+}
+.hero-side{
+  background:#ffffff13;
+  border:1px solid #ffffff40;
+  border-radius:22px;
+  padding:25px;
+  text-align:center;
+  backdrop-filter:blur(8px);
+}
+.hero-side .cap{font-size:4rem}
+.hero-side h2{color:#ffda45}
+.hero-side p{font-size:.9rem}
+.hero .btn{background:#ffca28;color:#102a43}
+.hero .btn.alt{
+  background:transparent;
+  color:white;
+  border:1px solid #ffffff80;
+}
+@media(max-width:760px){
+  .hero{padding:42px 5%}
+  .hero-layout{grid-template-columns:1fr}
+  .hero-side{padding:17px}
+}
+
 </style></head>
 <body>
 <header><div class="nav"><div class="brand">📘 MANISH_ROX_21</div><nav>
 <a href="#home">होम / Home</a><a href="#exams">परीक्षाएँ / Exams</a><a href="#test">टेस्ट / Test</a><a href="#scholarship">छात्रवृत्ति / Scholarship</a><a href="#about">हमारे बारे में / About</a>
 </nav></div></header>
 <main>
-<section class="hero" id="home"><div class="inner"><div>
+<section 
+<section class="hero" id="home">
+  <div class="hero-layout">
+    <div>
+      <div class="hero-kicker">
+        🎓 FREE LEARNING PLATFORM | निःशुल्क शिक्षा मंच
+      </div>
+
+      <h1>
+        MANISH <span>ROX 21</span><br>
+        शिक्षा भी, सफलता भी!
+      </h1>
+
+      <h2>Learn Today, Succeed Tomorrow.</h2>
+
+      <p>
+        प्रतियोगी परीक्षाओं की तैयारी अब होगी आसान।
+        सरल हिंदी में नोट्स, अभ्यास प्रश्न, सामान्य ज्ञान
+        और ऑनलाइन टेस्ट।
+      </p>
+
+      <div class="actions">
+        <a class="btn" href="#exams">📚 पढ़ाई शुरू करें</a>
+        <a class="btn alt" href="#test">📝 Demo Test</a>
+      </div>
+
+      <div class="hero-tags">
+        <span class="hero-tag">🚆 RRB Group D</span>
+        <span class="hero-tag">👮 Bihar Police</span>
+        <span class="hero-tag">📝 SSC GD</span>
+        <span class="hero-tag">⭐ Bihar Daroga</span>
+        <span class="hero-tag">🛠️ RRB Technician</span>
+      </div>
+    </div>
+
+    <div class="hero-side">
+      <div class="cap">🎓</div>
+      <h2>MANISH ROX 21</h2>
+      <p>Education & Learning Portal</p>
+      <p>सीखें • अभ्यास करें • आगे बढ़ें</p>
+      <p>Study Hard • Achieve More</p>
+      <span class="badge">Free Education Initiative</span>
+    </div>
+  </div>
+</section>
+><div class="inner"><div>
 <div class="eyebrow">FREE LEARNING PLATFORM | निःशुल्क शिक्षा मंच</div>
 <h1>शिक्षा भी, सफलता भी!<br>Learn Today, Succeed Tomorrow.</h1>
 <p>प्रतियोगी परीक्षाओं की तैयारी के लिए सरल हिंदी और English में अध्ययन सामग्री, अभ्यास प्रश्न और ऑनलाइन टेस्ट।</p>
