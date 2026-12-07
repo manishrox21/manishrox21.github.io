@@ -1,632 +1,741 @@
 
-<!doctype html>
+<!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta name="google-site-verification" content="obDw-VYstKmXrcwVWx3TD9PT8Ng_Sw1Wv0vjyFadWqg" />
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="MANISH ROX 21 - Free Education and Competitive Exam Preparation Portal">
+<meta name="google-site-verification" content="obDw-VYstKmXrcwVWx3TD9PT8Ng_Sw1Wv0vjyFadWqg">
+
+<meta name="description" content="MANISH ROX 21 - Free Education Portal for RRB Group D, Bihar Police, SSC GD, Bihar Daroga and RRB Technician preparation.">
+
+<meta name="theme-color" content="#061735">
 
 <title>MANISH ROX 21 | Education Portal</title>
 
 <style>
-:root{
-  --navy:#102a43;
-  --blue:#1769aa;
-  --gold:#f4b942;
-  --ink:#172b4d;
-  --muted:#62748a;
-  --paper:#f7f9fc;
+:root {
+  --navy: #061735;
+  --blue: #0879c9;
+  --gold: #ffca28;
+  --white: #ffffff;
+  --ink: #172b4d;
+  --muted: #62748a;
+  --paper: #f5f8fc;
 }
 
-*{
-  box-sizing:border-box;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-body{
-  margin:0;
-  font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;
-  background:var(--paper);
-  color:var(--ink);
-  line-height:1.6;
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, "Noto Sans Devanagari", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
 }
 
 /* HEADER */
 
-header{
-  background:linear-gradient(120deg,#061735,#1769aa);
-  color:white;
-  padding:16px 5%;
-  box-shadow:0 3px 14px #102a4322;
+header {
+  background: linear-gradient(120deg, #061735, #1769aa);
+  color: white;
+  padding: 15px 5%;
 }
 
-.nav{
-  max-width:1100px;
-  margin:auto;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  flex-wrap:wrap;
+.nav {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
 }
 
-.brand{
-  font-size:1.25rem;
-  font-weight:850;
-  letter-spacing:.4px;
+.brand {
+  font-size: 21px;
+  font-weight: 800;
 }
 
-nav{
-  display:flex;
-  gap:7px;
-  flex-wrap:wrap;
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
-nav a{
-  color:white;
-  text-decoration:none;
-  padding:7px 9px;
-  border-radius:9px;
-  font-size:.9rem;
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 14px;
 }
 
-nav a:hover{
-  background:#ffffff22;
+nav a:hover {
+  background: #ffffff25;
 }
 
-/* HERO BANNER */
+/* HOME BANNER */
 
-.hero{
-  position:relative;
-  overflow:hidden;
-  padding:65px 5%;
-  color:white;
-  background:linear-gradient(125deg,#061735,#064b9b 60%,#0879c9);
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 5%;
+  color: white;
+  background: linear-gradient(125deg, #061735, #064b9b 60%, #0879c9);
 }
 
-.hero:before,
-.hero:after{
-  content:"";
-  position:absolute;
-  border-radius:50%;
-  background:#ffffff0c;
-  pointer-events:none;
+.hero-layout {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 30px;
+  align-items: center;
 }
 
-.hero:before{
-  width:360px;
-  height:360px;
-  right:-90px;
-  top:-150px;
+.hero-kicker {
+  display: inline-block;
+  background: #ffffff20;
+  border: 1px solid #ffffff45;
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
 }
 
-.hero:after{
-  width:260px;
-  height:260px;
-  left:-100px;
-  bottom:-150px;
+.hero h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  line-height: 1.2;
+  margin: 20px 0;
+  color: white;
 }
 
-.hero-layout{
-  max-width:1100px;
-  margin:auto;
-  display:grid;
-  grid-template-columns:1.4fr .6fr;
-  gap:25px;
-  align-items:center;
-  position:relative;
-  z-index:1;
+.hero h1 span {
+  color: #ffda45;
 }
 
-.hero-kicker{
-  display:inline-block;
-  background:#ffffff20;
-  border:1px solid #ffffff45;
-  padding:6px 13px;
-  border-radius:30px;
-  font-size:.85rem;
-  font-weight:750;
+.hero-subtitle {
+  font-size: 23px;
+  font-weight: bold;
+  margin-bottom: 12px;
 }
 
-.hero h1{
-  font-size:clamp(2.1rem,5vw,3.5rem);
-  line-height:1.18;
-  margin:17px 0;
-  color:white;
+.hero-description {
+  color: #e1edff;
+  max-width: 650px;
+  font-size: 16px;
 }
 
-.hero h1 span{
-  color:#ffda45;
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 23px;
 }
 
-.hero h2{
-  color:white;
+.btn {
+  display: inline-block;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  background: var(--blue);
+  color: white;
+  font-size: 14px;
 }
 
-.hero p{
-  color:#e1edff;
-  max-width:650px;
+.hero .btn {
+  background: var(--gold);
+  color: #102a43;
 }
 
-.actions{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin-top:22px;
+.hero .btn.alt {
+  background: transparent;
+  color: white;
+  border: 1px solid #ffffff90;
 }
 
-.btn{
-  display:inline-block;
-  border:0;
-  border-radius:12px;
-  padding:11px 17px;
-  font-weight:750;
-  text-decoration:none;
-  cursor:pointer;
-  background:var(--blue);
-  color:white;
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 24px;
 }
 
-.btn.alt{
-  background:white;
-  color:var(--blue);
-  border:1px solid #c8d9eb;
+.hero-tag {
+  background: #ffffff18;
+  border: 1px solid #ffffff45;
+  padding: 7px 11px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: bold;
 }
 
-.hero .btn{
-  background:#ffca28;
-  color:#102a43;
+.hero-side {
+  background: #ffffff15;
+  border: 1px solid #ffffff45;
+  border-radius: 22px;
+  padding: 28px 18px;
+  text-align: center;
 }
 
-.hero .btn.alt{
-  background:transparent;
-  color:white;
-  border:1px solid #ffffff80;
+.hero-side .cap {
+  font-size: 65px;
 }
 
-.hero-tags{
-  display:flex;
-  gap:9px;
-  flex-wrap:wrap;
-  margin-top:20px;
+.hero-side h2 {
+  color: #ffda45;
+  margin: 8px 0;
 }
 
-.hero-tag{
-  background:#ffffff18;
-  border:1px solid #ffffff45;
-  padding:8px 12px;
-  border-radius:10px;
-  font-weight:700;
-  font-size:.88rem;
+.hero-side p {
+  color: #e1edff;
+  font-size: 14px;
+  margin: 7px 0;
 }
 
-.hero-side{
-  background:#ffffff13;
-  border:1px solid #ffffff40;
-  border-radius:22px;
-  padding:25px;
-  text-align:center;
-  backdrop-filter:blur(8px);
-}
-
-.hero-side .cap{
-  font-size:4rem;
-}
-
-.hero-side h2{
-  color:#ffda45;
-}
-
-.hero-side p{
-  font-size:.9rem;
+.badge {
+  display: inline-block;
+  background: #e8f5ee;
+  color: #167347;
+  border-radius: 30px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: bold;
 }
 
 /* GENERAL SECTIONS */
 
-section{
-  padding:44px 5%;
+section {
+  padding: 45px 5%;
 }
 
-.wrap{
-  max-width:1100px;
-  margin:auto;
+.wrap {
+  max-width: 1100px;
+  margin: auto;
 }
 
-.head{
-  text-align:center;
-  margin-bottom:24px;
+.section-heading {
+  text-align: center;
+  margin-bottom: 28px;
 }
 
-.head h2{
-  font-size:1.9rem;
-  margin:0;
-  color:var(--navy);
+.section-heading h2 {
+  font-size: 28px;
+  color: var(--navy);
 }
 
-.head p{
-  color:var(--muted);
-  margin:6px 0;
+.section-heading p {
+  color: var(--muted);
+  margin-top: 6px;
 }
 
 /* EXAM CARDS */
 
-.grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:15px;
+.exam-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 17px;
 }
 
-.card{
-  background:white;
-  border:1px solid #e5ebf2;
-  border-radius:16px;
-  padding:19px;
-  box-shadow:0 5px 20px #102a4308;
+.card {
+  background: white;
+  border: 1px solid #e5ebf2;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 5px 20px #102a4308;
 }
 
-.icon{
-  font-size:1.8rem;
+.card-icon {
+  font-size: 35px;
 }
 
-.card h3{
-  margin:7px 0 4px;
+.card h3 {
+  margin: 8px 0;
+  color: var(--navy);
 }
 
-.card p{
-  color:var(--muted);
-  margin:0 0 10px;
+.card p {
+  color: var(--muted);
+  margin-bottom: 10px;
 }
 
-.soon{
-  font-size:.88rem;
-  color:var(--blue);
-  font-weight:700;
+.soon {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: bold;
 }
 
-/* TEST */
+/* DEMO TEST */
 
-.tint{
-  background:#eef5fb;
+.test-section {
+  background: #eaf4ff;
+}
+
+.test-card {
+  max-width: 700px;
+  margin: auto;
+}
+
+.test-card h3 {
+  margin-bottom: 10px;
+}
+
+.test-card p {
+  margin-bottom: 15px;
+}
+
+.test-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.test-options button {
+  margin-bottom: 5px;
+}
+
+.answer {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.answer.correct {
+  color: #167347;
+}
+
+.answer.wrong {
+  color: #c0392b;
 }
 
 /* SCHOLARSHIP */
 
-.scholar{
-  background:#fff7e6;
+.scholarship-section {
+  background: #fff7e6;
 }
 
-.scholarbox{
-  max-width:900px;
-  margin:auto;
-  background:white;
-  border:1px solid #f1dfb9;
-  border-radius:19px;
-  padding:25px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:18px;
-  flex-wrap:wrap;
+.scholarship-box {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border: 1px solid #f1dfb9;
+  border-radius: 18px;
+  padding: 25px;
 }
 
-.badge{
-  display:inline-block;
-  background:#e8f5ee;
-  color:#167347;
-  border-radius:30px;
-  padding:4px 10px;
-  font-size:.8rem;
-  font-weight:750;
+.scholarship-box h2 {
+  margin: 12px 0;
 }
 
-.note{
-  font-size:.88rem;
-  color:var(--muted);
+.scholarship-box p {
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+/* ABOUT AND CONTACT */
+
+.info-card {
+  background: white;
+  border: 1px solid #e5ebf2;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.info-card p {
+  margin: 8px 0;
 }
 
 /* FOOTER */
 
-footer{
-  background:var(--navy);
-  color:#dbe8f5;
-  padding:25px 5%;
-  text-align:center;
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
 }
 
-footer p{
-  margin:4px;
+footer p {
+  margin: 5px;
+  color: #dbe8f5;
 }
 
-/* MOBILE RESPONSIVE */
+footer a {
+  color: #ffda45;
+}
 
-@media(max-width:760px){
+/* MOBILE DESIGN */
 
-  .hero{
-    padding:42px 5%;
+@media (max-width: 760px) {
+
+  .nav {
+    justify-content: center;
   }
 
-  .hero-layout{
-    grid-template-columns:1fr;
+  nav {
+    justify-content: center;
   }
 
-  .hero-side{
-    padding:17px;
+  .hero {
+    padding: 42px 5%;
   }
 
-  .grid{
-    grid-template-columns:1fr;
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
   }
 
-  .nav{
-    justify-content:center;
+  .hero h1 {
+    font-size: 35px;
   }
 
-  nav{
-    justify-content:center;
+  .hero-subtitle {
+    font-size: 19px;
   }
 
-  .head h2{
-    font-size:1.5rem;
+  .hero-side {
+    padding: 20px;
+  }
+
+  .exam-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+
+  section {
+    padding: 35px 5%;
+  }
+
+  .test-options {
+    flex-direction: column;
+  }
+
+  .test-options button {
+    width: 100%;
   }
 }
+
 </style>
 </head>
 
 <body>
 
-<header>
-<div class="nav">
-<div class="brand">📘 MANISH_ROX_21</div>
+<!-- HEADER -->
 
-<nav>
-<a href="#home">होम / Home</a>
-<a href="#exams">परीक्षाएँ / Exams</a>
-<a href="#test">टेस्ट / Test</a>
-<a href="#scholarship">छात्रवृत्ति / Scholarship</a>
-<a href="#about">हमारे बारे में / About</a>
-</nav>
-</div>
+<header>
+  <div class="nav">
+
+    <div class="brand">📘 MANISH_ROX_21</div>
+
+    <nav>
+      <a href="#home">होम</a>
+      <a href="#exams">परीक्षाएँ</a>
+      <a href="#test">ऑनलाइन टेस्ट</a>
+      <a href="#scholarship">छात्रवृत्ति</a>
+      <a href="#about">About Us</a>
+    </nav>
+
+  </div>
 </header>
 
 <main>
 
-<!-- NEW HOME BANNER -->
+<!-- HOME BANNER -->
 
 <section class="hero" id="home">
-<div class="hero-layout">
 
-<div>
+  <div class="hero-layout">
 
-<div class="hero-kicker">
-🎓 FREE LEARNING PLATFORM | निःशुल्क शिक्षा मंच
-</div>
+    <div>
 
-<h1>
-MANISH <span>ROX 21</span><br>
-शिक्षा भी, सफलता भी!
-</h1>
+      <div class="hero-kicker">
+        🎓 FREE LEARNING PLATFORM | निःशुल्क शिक्षा मंच
+      </div>
 
-<h2>Learn Today, Succeed Tomorrow.</h2>
+      <h1>
+        MANISH <span>ROX 21</span><br>
+        शिक्षा भी, सफलता भी!
+      </h1>
 
-<p>
-प्रतियोगी परीक्षाओं की तैयारी अब होगी आसान।
-सरल हिंदी में नोट्स, अभ्यास प्रश्न, सामान्य ज्ञान
-और ऑनलाइन टेस्ट।
-</p>
+      <div class="hero-subtitle">
+        Learn Today, Succeed Tomorrow.
+      </div>
 
-<div class="actions">
-<a class="btn" href="#exams">📚 पढ़ाई शुरू करें</a>
-<a class="btn alt" href="#test">📝 Demo Test</a>
-</div>
+      <p class="hero-description">
+        प्रतियोगी परीक्षाओं की तैयारी अब होगी आसान।
+        सरल हिंदी में नोट्स, अभ्यास प्रश्न, सामान्य ज्ञान
+        और ऑनलाइन टेस्ट।
+      </p>
 
-<div class="hero-tags">
-<span class="hero-tag">🚆 RRB Group D</span>
-<span class="hero-tag">👮 Bihar Police</span>
-<span class="hero-tag">📝 SSC GD</span>
-<span class="hero-tag">⭐ Bihar Daroga</span>
-<span class="hero-tag">🛠️ RRB Technician</span>
-</div>
+      <div class="actions">
+        <a class="btn" href="#exams">📚 पढ़ाई शुरू करें</a>
+        <a class="btn alt" href="#test">📝 Demo Test</a>
+      </div>
 
-</div>
+      <div class="hero-tags">
+        <span class="hero-tag">🚆 RRB Group D</span>
+        <span class="hero-tag">👮 Bihar Police</span>
+        <span class="hero-tag">📝 SSC GD</span>
+        <span class="hero-tag">⭐ Bihar Daroga</span>
+        <span class="hero-tag">🛠️ RRB Technician</span>
+      </div>
 
-<div class="hero-side">
-<div class="cap">🎓</div>
-<h2>MANISH ROX 21</h2>
-<p>Education & Learning Portal</p>
-<p>सीखें • अभ्यास करें • आगे बढ़ें</p>
-<p>Study Hard • Achieve More</p>
-<span class="badge">Free Education Initiative</span>
-</div>
+    </div>
 
-</div>
+    <div class="hero-side">
+
+      <div class="cap">🎓</div>
+
+      <h2>MANISH ROX 21</h2>
+
+      <p>Education & Learning Portal</p>
+      <p>सीखें • अभ्यास करें • आगे बढ़ें</p>
+      <p>Study Hard • Achieve More</p>
+
+      <span class="badge">Free Education Initiative</span>
+
+    </div>
+
+  </div>
+
 </section>
 
 <!-- EXAM SECTION -->
 
 <section id="exams">
-<div class="wrap">
 
-<div class="head">
-<h2>अपनी परीक्षा चुनें / Choose Your Exam</h2>
-<p>विषयवार तैयारी और अभ्यास सामग्री / Subject-wise preparation and practice material</p>
-</div>
+  <div class="wrap">
 
-<div class="grid">
+    <div class="section-heading">
+      <h2>अपनी परीक्षा चुनें / Choose Your Exam</h2>
+      <p>विषयवार तैयारी और अभ्यास सामग्री</p>
+    </div>
 
-<article class="card">
-<div class="icon">🚆</div>
-<h3>RRB Group D</h3>
-<p>गणित, विज्ञान, रीजनिंग और सामान्य जागरूकता।</p>
-<p>Maths, Science, Reasoning and General Awareness.</p>
-<div class="soon">अध्ययन सामग्री जल्द / Coming soon</div>
-</article>
+    <div class="exam-grid">
 
-<article class="card">
-<div class="icon">👮</div>
-<h3>Bihar Police</h3>
-<p>सामान्य ज्ञान, हिंदी, गणित और अभ्यास प्रश्न।</p>
-<p>General Knowledge, Hindi, Maths and practice.</p>
-<div class="soon">अध्ययन सामग्री जल्द / Coming soon</div>
-</article>
+      <article class="card">
+        <div class="card-icon">🚆</div>
+        <h3>RRB Group D</h3>
+        <p>गणित, विज्ञान, रीजनिंग और सामान्य जागरूकता।</p>
+        <div class="soon">अध्ययन सामग्री जल्द / Coming Soon</div>
+      </article>
 
-<article class="card">
-<div class="icon">📝</div>
-<h3>SSC GD</h3>
-<p>रीजनिंग, सामान्य ज्ञान, गणित और भाषा।</p>
-<p>Reasoning, General Knowledge, Maths and language.</p>
-<div class="soon">अध्ययन सामग्री जल्द / Coming soon</div>
-</article>
+      <article class="card">
+        <div class="card-icon">👮</div>
+        <h3>Bihar Police</h3>
+        <p>सामान्य ज्ञान, हिंदी, गणित और अभ्यास प्रश्न।</p>
+        <div class="soon">अध्ययन सामग्री जल्द / Coming Soon</div>
+      </article>
 
-<article class="card">
-<div class="icon">⭐</div>
-<h3>Bihar Daroga</h3>
-<p>बिहार सामान्य ज्ञान और प्रतियोगी परीक्षा की तैयारी।</p>
-<p>Bihar GK and competitive exam preparation.</p>
-<div class="soon">अध्ययन सामग्री जल्द / Coming soon</div>
-</article>
+      <article class="card">
+        <div class="card-icon">📝</div>
+        <h3>SSC GD</h3>
+        <p>रीजनिंग, सामान्य ज्ञान, गणित और भाषा।</p>
+        <div class="soon">अध्ययन सामग्री जल्द / Coming Soon</div>
+      </article>
 
-<article class="card">
-<div class="icon">🛠️</div>
-<h3>RRB Technician</h3>
-<p>विज्ञान, तकनीकी विषय और परीक्षा अभ्यास।</p>
-<p>Science, technical subjects and exam practice.</p>
-<div class="soon">अध्ययन सामग्री जल्द / Coming soon</div>
-</article>
+      <article class="card">
+        <div class="card-icon">⭐</div>
+        <h3>Bihar Daroga</h3>
+        <p>बिहार सामान्य ज्ञान और प्रतियोगी परीक्षा की तैयारी।</p>
+        <div class="soon">अध्ययन सामग्री जल्द / Coming Soon</div>
+      </article>
 
-<article class="card">
-<div class="icon">📚</div>
-<h3>Study Material</h3>
-<p>नोट्स, PDF और विषयवार प्रश्न।</p>
-<p>Notes, PDFs and topic-wise questions.</p>
-<div class="soon">जल्द उपलब्ध / Available soon</div>
-</article>
+      <article class="card">
+        <div class="card-icon">🛠️</div>
+        <h3>RRB Technician</h3>
+        <p>विज्ञान, तकनीकी विषय और परीक्षा अभ्यास।</p>
+        <div class="soon">अध्ययन सामग्री जल्द / Coming Soon</div>
+      </article>
 
-</div>
-</div>
+      <article class="card">
+        <div class="card-icon">📚</div>
+        <h3>Study Material</h3>
+        <p>नोट्स, PDF और विषयवार प्रश्न।</p>
+        <div class="soon">जल्द उपलब्ध / Coming Soon</div>
+      </article>
+
+    </div>
+
+  </div>
+
 </section>
 
 <!-- DEMO TEST -->
 
-<section class="tint" id="test">
-<div class="wrap">
+<section class="test-section" id="test">
 
-<div class="head">
-<h2>डेमो ऑनलाइन टेस्ट / Demo Online Test</h2>
-<p>एक नमूना प्रश्न हल करें / Try a sample question</p>
-</div>
+  <div class="wrap">
 
-<div class="card" style="max-width:700px;margin:auto">
+    <div class="section-heading">
+      <h2>डेमो ऑनलाइन टेस्ट / Demo Online Test</h2>
+      <p>एक नमूना प्रश्न हल करें</p>
+    </div>
 
-<h3>प्रश्न / Question: पौधों में भोजन बनाने की प्रक्रिया क्या कहलाती है?</h3>
+    <div class="card test-card">
 
-<p>What is the process by which plants make food?</p>
+      <h3>
+        प्रश्न: पौधों में भोजन बनाने की प्रक्रिया क्या कहलाती है?
+      </h3>
 
-<button class="btn alt" onclick="check(false)">वाष्पोत्सर्जन / Transpiration</button>
+      <p>
+        What is the process by which plants make food?
+      </p>
 
-<button class="btn" onclick="check(true)">प्रकाश संश्लेषण / Photosynthesis</button>
+      <div class="test-options">
 
-<button class="btn alt" onclick="check(false)">श्वसन / Respiration</button>
+        <button class="btn" type="button" onclick="checkAnswer(false)">
+          वाष्पोत्सर्जन / Transpiration
+        </button>
 
-<p id="result" aria-live="polite"></p>
+        <button class="btn" type="button" onclick="checkAnswer(true)">
+          प्रकाश संश्लेषण / Photosynthesis
+        </button>
 
-</div>
-</div>
+        <button class="btn" type="button" onclick="checkAnswer(false)">
+          श्वसन / Respiration
+        </button>
+
+      </div>
+
+      <p id="result" class="answer" aria-live="polite"></p>
+
+    </div>
+
+  </div>
+
 </section>
 
-<!-- SCHOLARSHIP INFORMATION -->
+<!-- SCHOLARSHIP -->
 
-<section class="scholar" id="scholarship">
-<div class="scholarbox">
+<section class="scholarship-section" id="scholarship">
 
-<div>
-<span class="badge">Scholarship Information</span>
+  <div class="scholarship-box">
 
-<h2>छात्रवृत्ति / Scholarship</h2>
+    <span class="badge">Scholarship Information</span>
 
-<p>
-छात्रवृत्ति की पात्रता, राशि, चयन प्रक्रिया और आवेदन की तारीखें आधिकारिक घोषणा के बाद यहाँ प्रकाशित होंगी।
-</p>
+    <h2>छात्रवृत्ति / Scholarship</h2>
 
-<p>
-Eligibility, amount, selection process and application dates will be published after an official announcement.
-</p>
+    <p>
+      छात्रवृत्ति की पात्रता, राशि, चयन प्रक्रिया और आवेदन की तारीखें
+      आधिकारिक घोषणा के बाद यहाँ प्रकाशित होंगी।
+    </p>
 
-<p class="note">
-अभी आवेदन शुरू नहीं हुए हैं। कृपया किसी को पैसे या OTP, पासवर्ड, बैंक/आधार विवरण न दें।
-</p>
+    <p>
+      Eligibility, amount, selection process and application dates
+      will be published after an official announcement.
+    </p>
 
-<p class="note">
-Applications are not open yet. Never share OTPs, passwords, bank or Aadhaar details.
-</p>
-</div>
+    <p>
+      अभी आवेदन शुरू नहीं हुए हैं। किसी को पैसे, OTP, पासवर्ड,
+      बैंक या आधार विवरण न दें।
+    </p>
 
-<a class="btn" href="#contact">संपर्क / Contact</a>
+  </div>
 
-</div>
 </section>
 
 <!-- ABOUT US -->
 
 <section id="about">
-<div class="wrap">
 
-<div class="head">
-<h2>हमारे बारे में / About Us</h2>
+  <div class="wrap">
 
-<p>विद्यार्थियों तक सरल और उपयोगी शिक्षा सामग्री पहुँचाना हमारा उद्देश्य है।</p>
+    <div class="section-heading">
+      <h2>हमारे बारे में / About Us</h2>
+      <p>
+        विद्यार्थियों तक सरल और उपयोगी शिक्षा सामग्री पहुँचाना हमारा उद्देश्य है।
+      </p>
+    </div>
 
-<p>Our aim is to make useful learning resources easier to access.</p>
-</div>
+    <div class="info-card">
 
-<div class="card">
+      <p><strong>मालिक / Owner:</strong> Manish</p>
 
-<p><strong>मालिक / Owner:</strong> Manish</p>
+      <p><strong>वेबसाइट:</strong> MANISH_ROX_21</p>
 
-<p><strong>वेबसाइट / Website:</strong> MANISH_ROX_21</p>
+      <p>
+        हमारा उद्देश्य विद्यार्थियों को प्रतियोगी परीक्षाओं
+        की तैयारी में उपयोगी अध्ययन सामग्री उपलब्ध कराना है।
+      </p>
 
-<p class="note">
-यह शुरुआती वेबसाइट नमूना है। प्रकाशित करने से पहले अपना सही संपर्क विवरण, वास्तविक सामग्री, छात्रवृत्ति नियम और आवेदन फॉर्म जोड़ें।
-</p>
+    </div>
 
-</div>
-</div>
+  </div>
+
 </section>
 
 <!-- CONTACT -->
 
-<section id="contact" style="padding-top:0">
-<div class="wrap">
+<section id="contact">
 
-<div class="card">
-<h2>संपर्क करें / Contact Us</h2>
+  <div class="wrap">
 
-<p>यहाँ अपना वास्तविक ईमेल या संपर्क लिंक जोड़ें।</p>
+    <div class="section-heading">
+      <h2>संपर्क करें / Contact Us</h2>
+      <p>MANISH ROX 21 से जुड़ें</p>
+    </div>
 
-<p class="note">
-अपना निजी फोन नंबर सार्वजनिक करने से पहले सावधानी रखें।
-</p>
-</div>
+    <div class="info-card">
+      <p>संपर्क ईमेल और अन्य विवरण जल्द उपलब्ध होंगे।</p>
+    </div>
 
-</div>
+  </div>
+
 </section>
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-<p><strong>MANISH_ROX_21</strong> — शिक्षा भी, सफलता भी!</p>
-<p>Education & Scholarship Portal | © 2026</p>
+
+  <p><strong>MANISH_ROX_21</strong></p>
+
+  <p>शिक्षा भी, सफलता भी!</p>
+
+  <p>Education Portal | © 2026</p>
+
 </footer>
 
-<script>
-function check(ok){
+<!-- JAVASCRIPT -->
 
-document.getElementById('result').textContent = ok
-? 'सही जवाब! शाबाश। / Correct answer! Well done.'
-: 'फिर कोशिश करें। सही उत्तर: प्रकाश संश्लेषण / Try again. Correct answer: Photosynthesis.';
+<script>
+
+function checkAnswer(correct) {
+
+  const result = document.getElementById("result");
+
+  if (correct) {
+
+    result.textContent = "सही जवाब! शाबाश। / Correct Answer! Well Done.";
+
+    result.className = "answer correct";
+
+  } else {
+
+    result.textContent = "गलत जवाब। सही उत्तर: प्रकाश संश्लेषण / Correct Answer: Photosynthesis.";
+
+    result.className = "answer wrong";
+
+  }
 
 }
+
 </script>
 
 </body>
 </html>
+
