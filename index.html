@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
@@ -12,7 +13,6 @@
 
 <title>MANISH ROX 21 | Education Portal</title>
 
-<!-- WEBSITE LOGO / FAVICON -->
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
 
@@ -61,8 +61,6 @@ header {
   gap: 15px;
   flex-wrap: wrap;
 }
-
-/* UPDATED BRAND LOGO */
 
 .brand {
   display: flex;
@@ -361,7 +359,7 @@ section {
   color: var(--muted);
 }
 
-/* ABOUT AND CONTACT */
+/* ABOUT */
 
 .info-card {
   background: white;
@@ -372,6 +370,77 @@ section {
 
 .info-card p {
   margin: 8px 0;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.contact-card {
+  background: white;
+  border: 1px solid #e5ebf2;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.contact-card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.contact-card p {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.instagram-btn {
+  display: inline-block;
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  color: white;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+  color: var(--ink);
+}
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 6px;
+  border: 1px solid #ccd6e2;
+  border-radius: 8px;
+  font: inherit;
+  background: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--blue);
+  border-color: var(--blue);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+  margin-top: 16px;
 }
 
 /* FOOTER */
@@ -390,6 +459,7 @@ footer p {
 
 footer a {
   color: #ffda45;
+  text-decoration: none;
 }
 
 /* MOBILE DESIGN */
@@ -454,6 +524,10 @@ footer a {
   .test-options button {
     width: 100%;
   }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 </style>
@@ -477,6 +551,7 @@ footer a {
       <a href="#test">ऑनलाइन टेस्ट</a>
       <a href="#scholarship">छात्रवृत्ति</a>
       <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
     </nav>
 
   </div>
@@ -720,8 +795,111 @@ footer a {
       <p>MANISH ROX 21 से जुड़ें</p>
     </div>
 
-    <div class="info-card">
-      <p>संपर्क ईमेल और अन्य विवरण जल्द उपलब्ध होंगे।</p>
+    <div class="contact-grid">
+
+      <!-- INSTAGRAM -->
+
+      <div class="contact-card">
+
+        <h3>📸 Instagram पर जुड़ें</h3>
+
+        <p>
+          MANISH ROX 21 के साथ जुड़े रहें।
+          हमारे Instagram पेज को Follow करें।
+        </p>
+
+        <a
+          class="instagram-btn"
+          href="https://www.instagram.com/manish_rox_21/"
+          target="_blank"
+          rel="noopener noreferrer">
+          📸 Follow on Instagram
+        </a>
+
+        <p style="margin-top:18px;">
+          <strong>Email:</strong>
+          <a href="mailto:ikshabala@gmail.com">
+            ikshabala@gmail.com
+          </a>
+        </p>
+
+      </div>
+
+      <!-- CONTACT FORM -->
+
+      <div class="contact-card">
+
+        <h3>✉️ Send Us a Message</h3>
+
+        <p>
+          कोई सवाल, सुझाव या समस्या है?
+          नीचे फॉर्म भरकर हमें संदेश भेजें।
+        </p>
+
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/ikshabala@gmail.com"
+          method="POST">
+
+          <input
+            type="hidden"
+            name="_subject"
+            value="New Message - MANISH ROX 21">
+
+          <input
+            type="hidden"
+            name="_template"
+            value="table">
+
+          <input
+            type="hidden"
+            name="_captcha"
+            value="true">
+
+          <label for="contact-name">
+            आपका नाम / Your Name
+          </label>
+
+          <input
+            type="text"
+            id="contact-name"
+            name="name"
+            placeholder="अपना नाम लिखें"
+            maxlength="80"
+            required>
+
+          <label for="contact-email">
+            ईमेल / Email
+          </label>
+
+          <input
+            type="email"
+            id="contact-email"
+            name="email"
+            placeholder="अपना ईमेल लिखें"
+            maxlength="120"
+            required>
+
+          <label for="contact-message">
+            आपका संदेश / Your Message
+          </label>
+
+          <textarea
+            id="contact-message"
+            name="message"
+            rows="5"
+            maxlength="3000"
+            placeholder="अपना संदेश यहाँ लिखें..."
+            required></textarea>
+
+          <button type="submit" class="btn">
+            📩 Send Message
+          </button>
+
+        </form>
+
+      </div>
+
     </div>
 
   </div>
@@ -739,6 +917,12 @@ footer a {
   <p>शिक्षा भी, सफलता भी!</p>
 
   <p>Education Portal | © 2026</p>
+
+  <p
+    <a href="#home">Home</a> |
+    <a href="#about">About Us</a> |
+    <a href="#contact">Contact Us</a>
+  </p>
 
 </footer>
 
@@ -770,4 +954,6 @@ function checkAnswer(correct) {
 
 </body>
 </html>
-  
+
+
+    
